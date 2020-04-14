@@ -20,3 +20,11 @@
 * `DESA_KEC="PR4MB0N"` >> Ganti dengan nama kecamatan
 * `DESA_KAB="S1D04RJ0"` >> Ganti dengan nama kabupaten
  
+### AKSES ADMIN
+* Username: `admin`
+* Password: `spora.id`
+
+### AKSES PEMANTAU
+* Username: `tamu`
+* Password: `spora.id`
+> Pemantau = hanya dapat melihat data yang masuk.
