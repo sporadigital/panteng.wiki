@@ -26,4 +26,5 @@
 ***
 ![](http://i0.wp.com/pitu.spora.id/panteng/step-12_konfigurasi%20database.png?w=500px) 
 * Konfigurasi nama wilayah
+***
 ![](http://i0.wp.com/pitu.spora.id/panteng/step-13_konfigurasi%20wilayah.png?w=500px)
