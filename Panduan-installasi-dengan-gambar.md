@@ -22,4 +22,8 @@
 * Rename file !.env menjadi .env 
 ***
 ![](http://i0.wp.com/pitu.spora.id/panteng/step-10_rename%20file%20!.env%20menjadi%20.env.png?w=500px)
-* Konfigurasi database, isi 
+* Konfigurasi database, isi nama database, username dan password database
+***
+![](http://i0.wp.com/pitu.spora.id/panteng/step-12_konfigurasi%20database.png?w=500px) 
+* Konfigurasi nama wilayah
+![](http://i0.wp.com/pitu.spora.id/panteng/step-13_konfigurasi%20wilayah.png?w=500px)
