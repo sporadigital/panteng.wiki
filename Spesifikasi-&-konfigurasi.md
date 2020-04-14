@@ -10,12 +10,6 @@
 * Tokenizer PHP Extension
 * XML PHP Extension
 
-### INSTALASI
-* Upload semua file ke direktori `public_html` yang ada di hosting
-* Extract file yang telah di upload
-* Siapkan tabel database di hosting
-* Import database (file `*.sql`) yang ada di folder `!info`
-
 ### KONFIGURASI
 1. Rename file `!.env` jadi `.env`
 1. Edit file `.env`. Lakukan penyesuaian untuk variabel berikut:
